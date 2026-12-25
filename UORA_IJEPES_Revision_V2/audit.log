@@ -1,0 +1,6 @@
+480 runs verified: initial IDs, combined delivery, first 40 ms age criterion, first-window voltage RMSE, 80 ms detection. All 20 dispersed trace counts matched.
+Run-level mean prior detection percentages, exact arrival and 1 ms evaluation
+       pre_exact  first_pre
+first                      
+load   17.093750  17.093750
+pv     19.722222  19.722222

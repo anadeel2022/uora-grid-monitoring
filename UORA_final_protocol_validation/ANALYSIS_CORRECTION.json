@@ -1,0 +1,7 @@
+{
+  "time_utc": "2026-11-04T11:14:01.455434+00:00",
+  "file": "code/analyze.py",
+  "old_sha256": "53d3f72344163bab323a1f0d4a590931cfbd8ccabbbca3f59d928552c5aeafe3",
+  "new_sha256": "20d38f778780fa6c210a81ab0327c6f7913ecc9475f8f66a265378debaebc8a6",
+  "reason": "Preanalysis engineering correction: clip PHY intervals at both observation boundaries, including transmissions starting before t0; require all 160 matched scenarios. No primary outcome, seed, endpoint or criterion changed. No main cohort effects have been calculated or inspected. Early/late intervals are descriptive; only initial/later/all belong to the 24-contrast simultaneous family."
+}

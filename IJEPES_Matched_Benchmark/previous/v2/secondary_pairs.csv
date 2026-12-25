@@ -1,0 +1,71 @@
+comparison,metric,n,difference,lower,upper,positive,negative
+rr immediate minus deferred,first_fresh40,20,2.794921875,1.4452379312576307,4.144605818742369,16,4
+rr immediate minus deferred,first_age,20,-2.5646679687500002,-3.166101023862829,-1.9632349136371716,0,20
+rr immediate minus deferred,first_rmse_mpu,20,-0.4617717666081365,-0.9945926041526576,0.07104907093638452,7,13
+rr immediate minus deferred,first_missing,20,0.0,0.0,0.0,0,0
+rr immediate minus deferred,first_det80,20,0.0,0.0,0.0,0,0
+rr immediate minus deferred,first_delay_capped,20,-1.7418750000000003,-3.7547583078836793,0.2710083078836787,6,14
+rr immediate minus deferred,first_pre,20,-1.2291666666666665,-8.140270213436139,5.681936880102807,5,5
+rr immediate minus deferred,second_fresh40,20,1.173828125,0.7138679731497751,1.633788276850225,18,2
+rr immediate minus deferred,combined_pct,20,0.0,0.0,0.0,0,0
+rr immediate minus deferred,report_ms,20,-2.0584800000000003,-4.620535185505711,0.5035751855057096,9,11
+backlog immediate minus deferred,first_fresh40,20,11.47265625,10.354180101352098,12.591132398647902,20,0
+backlog immediate minus deferred,first_age,20,-5.239375,-5.7147876397837605,-4.763962360216239,0,20
+backlog immediate minus deferred,first_rmse_mpu,20,-1.4839392646628333,-2.0862471861055054,-0.8816313432201615,3,17
+backlog immediate minus deferred,first_missing,20,0.0,0.0,0.0,0,0
+backlog immediate minus deferred,first_det80,20,0.0,0.0,0.0,0,0
+backlog immediate minus deferred,first_delay_capped,20,-9.657569444444444,-13.505474614917919,-5.809664273970969,2,18
+backlog immediate minus deferred,first_pre,20,-10.0,-17.217856834171663,-2.7821431658283355,1,8
+backlog immediate minus deferred,second_fresh40,20,3.1425781250000018,0.130590304659556,6.1545659453404475,14,6
+backlog immediate minus deferred,combined_pct,20,5.1699294090546095,4.299387286309134,6.040471531800085,20,0
+backlog immediate minus deferred,report_ms,20,-20.555799999999994,-29.429837810304477,-11.681762189695512,4,16
+immediate RR minus backlog,first_fresh40,20,19.736328125,18.58311817678117,20.88953807321883,20,0
+immediate RR minus backlog,first_age,20,-7.198203124999997,-7.689718336192049,-6.706687913807945,0,20
+immediate RR minus backlog,first_rmse_mpu,20,-1.4686399006006812,-1.9464724591226994,-0.9908073420786631,1,19
+immediate RR minus backlog,first_missing,20,0.0,0.0,0.0,0,0
+immediate RR minus backlog,first_det80,20,0.0,0.0,0.0,0,0
+immediate RR minus backlog,first_delay_capped,20,-4.387152777777778,-6.741798755622834,-2.0325067999327215,3,17
+immediate RR minus backlog,first_pre,20,3.5208333333333335,-4.20424315272478,11.245909819391446,6,3
+immediate RR minus backlog,second_fresh40,20,34.3359375,31.639770522317484,37.032104477682516,20,0
+immediate RR minus backlog,combined_pct,20,3.315953540512897,2.615966809500802,4.015940271524992,20,0
+immediate RR minus backlog,report_ms,20,-140.68012,-147.0392756369971,-134.32096436300287,0,20
+deferred RR minus backlog,first_fresh40,20,28.4140625,26.8730684003488,29.9550565996512,20,0
+deferred RR minus backlog,first_age,20,-9.87291015625,-10.532835637436383,-9.212984675063618,0,20
+deferred RR minus backlog,first_rmse_mpu,20,-2.4908073986553783,-3.0375005367847567,-1.9441142605259998,0,20
+deferred RR minus backlog,first_missing,20,0.0,0.0,0.0,0,0
+deferred RR minus backlog,first_det80,20,0.0,0.0,0.0,0,0
+deferred RR minus backlog,first_delay_capped,20,-12.302847222222223,-16.55294570433992,-8.052748740104526,3,17
+deferred RR minus backlog,first_pre,20,-5.25,-13.855538278910421,3.355538278910421,3,6
+deferred RR minus backlog,second_fresh40,20,36.3046875,35.326052690442495,37.283322309557505,20,0
+deferred RR minus backlog,combined_pct,20,8.485882949567507,7.981473403195027,8.990292495939988,20,0
+deferred RR minus backlog,report_ms,20,-159.17744,-166.67681416228666,-151.67806583771332,0,20
+power minus core,first_fresh40,20,0.0,0.0,0.0,0,0
+power minus core,first_age,20,0.0,0.0,0.0,0,0
+power minus core,first_rmse_mpu,20,0.0,0.0,0.0,0,0
+power minus core,first_missing,20,0.0,0.0,0.0,0,0
+power minus core,first_det80,20,0.0,0.0,0.0,0,0
+power minus core,first_delay_capped,20,0.0,0.0,0.0,0,0
+power minus core,first_pre,20,0.0,0.0,0.0,0,0
+power minus core,second_fresh40,20,0.0,0.0,0.0,0,0
+power minus core,combined_pct,20,0.0,0.0,0.0,0,0
+power minus core,report_ms,20,0.0,0.0,0.0,0,0
+dispersed minus core,first_fresh40,20,0.744140625,-0.5395591441300733,2.0278403941300733,13,6
+dispersed minus core,first_age,20,0.5940625,0.12327886549996975,1.0648461345000304,17,3
+dispersed minus core,first_rmse_mpu,20,1.2291415737359757,0.8206957077088908,1.6375874397630605,19,1
+dispersed minus core,first_missing,20,0.0,0.0,0.0,0,0
+dispersed minus core,first_det80,20,0.0,0.0,0.0,0,0
+dispersed minus core,first_delay_capped,20,6.04625,3.6724646304219375,8.420035369578063,17,3
+dispersed minus core,first_pre,20,-6.8680555555555545,-11.50784964493933,-2.2282614661717783,0,8
+dispersed minus core,second_fresh40,20,-0.4570312500000018,-3.504590070266722,2.5905275702667185,10,10
+dispersed minus core,combined_pct,20,0.5913534694673949,-0.19352724187847625,1.3762341808132659,14,6
+dispersed minus core,report_ms,20,54.707475050000006,45.75614125256272,63.65880884743729,20,0
+edge minus core,first_fresh40,20,-0.794921875,-1.795436829747623,0.2055930797476231,10,9
+edge minus core,first_age,20,0.21287109375000063,-0.1732733121723266,0.5990154996723278,11,9
+edge minus core,first_rmse_mpu,20,0.007162009424763305,-0.30307006880422216,0.31739408765374877,10,8
+edge minus core,first_missing,20,0.0,0.0,0.0,0,0
+edge minus core,first_det80,20,0.0,0.0,0.0,0,0
+edge minus core,first_delay_capped,20,-0.3610416666666662,-1.9020632923223997,1.1799799589890672,5,10
+edge minus core,first_pre,20,1.4930555555555554,-3.8715789139863164,6.857690025097427,4,1
+edge minus core,second_fresh40,20,2.753906249999998,-0.08321173340711185,5.591024233407108,14,6
+edge minus core,combined_pct,20,0.1715669460229769,-0.7205306588665268,1.0636645509124805,12,8
+edge minus core,report_ms,20,-3.080959999999999,-11.568553056750982,5.406633056750984,10,10

@@ -1,0 +1,22 @@
+{
+  "rr": {
+    "label": "Credit RR \u00b7 3 RA",
+    "color": "#0072B2"
+  },
+  "backlog": {
+    "label": "BSR backlog \u00b7 3 RA",
+    "color": "#CC5100"
+  },
+  "sa": {
+    "label": "Scheduled only \u00b7 0 RA",
+    "color": "#00886A"
+  },
+  "ra5": {
+    "label": "Credit RR \u00b7 5 RA",
+    "color": "#975793"
+  },
+  "discovery": {
+    "label": "Buffer-aware \u00b7 3 RA",
+    "color": "#956600"
+  }
+}

@@ -1,0 +1,86 @@
+Core by setting, all arms
+                       first_fresh40  first_age  first_rmse_mpu  first_missing  first_det80  first_delay_capped  first_pre  second_fresh40  combined_pct  report_ms
+rule    timing    arm                                                                                                                                              
+backlog deferred  A           66.957     31.935          10.504            0.0      100.000              26.468     23.840          60.814        91.514    205.794
+                  N           66.943     32.082          10.859            0.0       99.132              27.679     23.840          60.947        91.448    201.923
+                  W           65.689     32.443          10.589            0.0       98.576              27.425     23.840          61.066        91.592    203.557
+        immediate A           78.430     26.696           9.020            0.0      100.000              16.811     13.840          63.957        96.684    185.238
+                  N           78.904     26.722           9.197            0.0      100.000              17.750     13.840          63.545        96.897    185.454
+                  W           76.844     27.387           9.337            0.0      100.000              18.618     13.840          62.307        96.402    187.204
+rr      deferred  A           95.371     22.062           8.013            0.0      100.000              14.165     18.590          97.119       100.000     46.616
+                  N           95.883     21.424           7.835            0.0      100.000              14.114     18.590          96.914       100.000     45.340
+                  W           95.039     22.228           8.072            0.0      100.000              14.588     18.590          96.961       100.000     47.413
+        immediate A           98.166     19.498           7.551            0.0      100.000              12.424     17.361          98.293       100.000     44.558
+                  N           98.385     19.355           7.724            0.0      100.000              12.855     17.361          98.479       100.000     46.079
+                  W           97.994     19.831           7.786            0.0      100.000              13.044     17.361          98.443       100.000     45.193
+Acquired by first event
+                         first_fresh40  first_age  first_rmse_mpu  first_missing  first_det80  first_delay_capped  first_pre  second_fresh40  combined_pct  report_ms
+first rule    timing                                                                                                                                                 
+load  backlog deferred          67.238     31.644          12.295            0.0        100.0              26.459     17.125          60.285        91.860    202.915
+              immediate         79.684     26.121          10.119            0.0        100.0              16.282     12.125          63.316        96.397    185.678
+      rr      deferred          96.465     21.632           9.129            0.0        100.0              14.298     16.625          96.871       100.000     43.739
+              immediate         98.469     19.063           8.397            0.0        100.0              11.814     22.500          97.996       100.000     43.304
+pv    backlog deferred          66.676     32.227           8.713            0.0        100.0              26.478     30.556          61.344        91.169    208.672
+              immediate         77.176     27.271           7.921            0.0        100.0              17.339     15.556          64.598        96.972    184.798
+      rr      deferred          94.277     22.493           6.898            0.0        100.0              14.033     20.556          97.367       100.000     49.494
+              immediate         97.863     19.932           6.706            0.0        100.0              13.033     12.222          98.590       100.000     45.811
+Pre-exchange detection by onset
+offset
+-10    46.258681
+-5     19.218750
+ 0     26.562500
+ 5      0.000000
+ 10     0.000000
+Name: first_pre, dtype: float64
+Paired core differences
+                   first_fresh40  first_age  first_rmse_mpu  first_missing  first_det80  first_delay_capped  first_pre  second_fresh40  combined_pct  report_ms
+rule    timing                                                                                                                                                 
+backlog deferred           1.268     -0.507          -0.085            0.0        1.424              -0.956        0.0          -0.252        -0.078      2.237
+        immediate          1.586     -0.691          -0.317            0.0        0.000              -1.807        0.0           1.650         0.282     -1.966
+rr      deferred           0.332     -0.166          -0.059            0.0        0.000              -0.423        0.0           0.158         0.000     -0.797
+        immediate          0.172     -0.333          -0.235            0.0        0.000              -0.620        0.0          -0.150         0.000     -0.635
+Sensitivity, immediate backlog, A
+           first_fresh40  first_age  first_rmse_mpu  first_missing  first_det80  first_delay_capped  first_pre  second_fresh40  combined_pct  report_ms
+group                                                                                                                                                  
+core              78.430     26.696           9.020          0.000      100.000              16.811     13.840          63.957        96.684    185.238
+dispersed         79.174     27.290          10.249          0.000      100.000              22.857      6.972          63.500        97.275    239.945
+edge              77.635     26.909           9.027          0.000      100.000              16.450     15.333          66.711        96.856    182.157
+power             78.430     26.696           9.020          0.000      100.000              16.811     13.840          63.957        96.684    185.238
+stress            65.404     34.469          10.431          0.137       94.097              26.611     18.340          61.934        70.539    106.345
+Joint stress configurations
+ n  period  power  payload  first_fresh40  first_age  first_rmse_mpu  first_missing  first_det80  first_delay_capped  first_pre  second_fresh40  combined_pct  report_ms
+16      10     20      100         100.00       9.46            5.69           0.00       100.00                9.00      88.89          100.00        100.00      59.47
+32      20     10      250          75.43      27.70            6.77           0.00       100.00               15.33      33.33           70.66         98.03     173.41
+64      50      2      500          46.68      47.74           12.19           0.00        88.89               30.89      33.33           42.93         49.02     228.82
+96      10     20     1000          13.48      64.89           13.42           0.00        83.33               63.00       0.00            7.73         21.40      16.53
+16      50     20      250          83.91      20.69            6.39           0.00       100.00               11.00       0.00           85.94         99.92      74.52
+32      10     10      500          65.20      32.73            7.97           0.00       100.00               34.33       0.00           57.66         89.18      20.88
+64      20      2     1000          35.74      53.08           12.21           0.00        88.89               40.89       0.00           47.62         41.50      75.57
+96      50     20      100          57.03      37.83            7.90           0.66       100.00               18.33      33.33           62.15         50.63     196.48
+16      20     20      500          93.75      17.67            7.18           0.00       100.00               12.78       0.00           92.34        100.00     127.91
+32      50     10     1000          40.31      51.74           11.15           0.00        83.33               55.50      16.67           35.31         74.87     166.51
+64      10      2      100          75.31      27.99           10.02           0.00       100.00               23.40       0.00           63.40         71.81      67.39
+96      20     20      250          62.38      36.27           16.93           0.00        62.50               52.44      12.50           63.28         42.18     150.50
+16      10     20     1000          99.14      20.26            6.70           0.00       100.00                6.40      80.00           89.92         99.95      16.53
+32      20     10      100          84.73      23.66           11.50           0.00       100.00               19.50       0.00           80.98         98.99     127.87
+64      50      2      250          58.01      37.71           11.17           0.00       100.00               29.60       0.00           44.92         56.78     242.53
+96      10     20      500          48.52      45.62           15.68           0.00        93.75               28.19       0.00           48.36         35.64      16.53
+16      50     20      100          89.45      15.92            7.57           0.00       100.00               14.60       0.00           86.25        100.00      50.26
+32      10     10      250          83.01      25.12           10.26           0.00       100.00               13.50      43.75           70.43         99.60      46.41
+64      20      2      500          54.77      41.27           13.06           0.00       100.00               21.60       0.00           47.81         52.25     157.19
+96      50     20     1000          41.25      52.01           14.85           2.07        81.25               31.94      25.00           40.98         29.04     111.60
+                      comparison         metric  n  difference  lower  upper  positive  negative
+     rr immediate minus deferred  first_fresh40 20       2.795  1.445  4.145        16         4
+     rr immediate minus deferred first_rmse_mpu 20      -0.462 -0.995  0.071         7        13
+backlog immediate minus deferred  first_fresh40 20      11.473 10.354 12.591        20         0
+backlog immediate minus deferred first_rmse_mpu 20      -1.484 -2.086 -0.882         3        17
+      immediate RR minus backlog  first_fresh40 20      19.736 18.583 20.890        20         0
+      immediate RR minus backlog first_rmse_mpu 20      -1.469 -1.946 -0.991         1        19
+       deferred RR minus backlog  first_fresh40 20      28.414 26.873 29.955        20         0
+       deferred RR minus backlog first_rmse_mpu 20      -2.491 -3.038 -1.944         0        20
+                power minus core  first_fresh40 20       0.000  0.000  0.000         0         0
+                power minus core first_rmse_mpu 20       0.000  0.000  0.000         0         0
+            dispersed minus core  first_fresh40 20       0.744 -0.540  2.028        13         6
+            dispersed minus core first_rmse_mpu 20       1.229  0.821  1.638        19         1
+                 edge minus core  first_fresh40 20      -0.795 -1.795  0.206        10         9
+                 edge minus core first_rmse_mpu 20       0.007 -0.303  0.317        10         8

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+ns3_checkout/
+*.pyc
+.DS_Store
+replay/
+Final/data/archive_mechanism.csv
+
+*/raw/
+*/inputs/
+*/results/

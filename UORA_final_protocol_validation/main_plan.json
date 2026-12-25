@@ -1,0 +1,3418 @@
+{
+  "frozen_at_utc": "2026-11-04T11:10:58.240573+00:00",
+  "ns3_commit": "26a409827af27bf18e4f9bc69d16fc30c587d850",
+  "jobs": [
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "rr",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "burst",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "immediate",
+      "seed": 1200020,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200001,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200002,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200003,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200004,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200005,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200006,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200007,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200008,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200009,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200010,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200011,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200012,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200013,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200014,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200015,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200016,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200017,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200018,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200019,
+      "arm": "N"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "A"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "W"
+    },
+    {
+      "scheduler": "backlog",
+      "family": "onoff",
+      "timing": "deferred",
+      "seed": 1200020,
+      "arm": "N"
+    }
+  ],
+  "sha256": {
+    "code/instrument.patch": "42c7c20668f9dbdc7acf615174b6ee5ebd250e9723f2860e9995b317a59495ea",
+    "code/make_traces.py": "09a5fd04912a07fd268df02bd59c0ec90e15a4aba78221524e3d35d197527cd5",
+    "code/final-uora.cc": "afa92b2d0822a6babf14120eadd2f1475bfc13399a283c687d4caa78d0e0ba11",
+    "code/COPYING": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+    "code/check_controls.py": "4b1a6b7070b8163932d24d9ad7ad153e5a4692d69a5bed5335a06f8418a4c99c",
+    "code/analyze.py": "53d3f72344163bab323a1f0d4a590931cfbd8ccabbbca3f59d928552c5aeafe3",
+    "code/run_grid.py": "071b46356e2abf2a197c42992fce8ed9faf3a1fd8b8edbc7d4ee99bf70210164",
+    "code/instrument.py": "07b5142c8d63fb413a7c2985a40cebab94de568d04923ee4af52b3953cd2c814",
+    "PREOUTCOME_PROTOCOL.md": "9360d8ba805b661b0d8b116fca988914abba1d501ae987117da0ef9048567378",
+    "results/main/traces/onoff_1200007.csv": "d9fe1cd05e72cb3c5569435e6bd3bb4883b055744327b3105d5d0772aeb79cb8",
+    "results/main/traces/onoff_1200014.csv": "9d6a4b02416dcb22a78a33f3362b41bec61155298f571ac1cb583e0101922bc2",
+    "results/main/traces/burst_1200012.csv": "84d99c505be04845b1c9e7f9a0600e97186c832f7acfa64477d480c63f54fa73",
+    "results/main/traces/onoff_1200016.csv": "79555a4bac5dc387b071034c66c83dd3d60c8b152afc63a78bef269525fc157a",
+    "results/main/traces/onoff_1200013.csv": "6266ae055853429d3a1e12c966a8f0d1f56ebffcbd790185fe9faaa93fab5f3a",
+    "results/main/traces/burst_1200005.csv": "47e22e2934b3c781419fefb2e87c0512dbaf05d38486848f722a011a68ac9cfb",
+    "results/main/traces/onoff_1200005.csv": "b9b7aa32050efe2f0f142ba5bf1e88309a7dbdc73209a3a6e9edf27348945cd2",
+    "results/main/traces/onoff_1200010.csv": "968d2204d864ddab5fa4ec7509accbe66fdf2e09c6b38ac75af5f446bd489820",
+    "results/main/traces/onoff_1200006.csv": "8e61527697293911ed37c4d08e76d35999cec8c06a444c3a69bc111fff5c7e92",
+    "results/main/traces/burst_1200001.csv": "f75540a0b5010350fe2af274e093e923605f62e1036cf2a7de9ea136ce93966a",
+    "results/main/traces/burst_1200016.csv": "f1ac16c87761c66698f28d78023002aaa7f031a565cdab333eacd251f85ef09b",
+    "results/main/traces/burst_1200019.csv": "478e7938527004d7e2158817e6c1f3efa947d66c64401842af59d5eda899108c",
+    "results/main/traces/burst_1200017.csv": "934f4266a0f07754fec9db74122f2fd295bf19ca6f366428784c987b9cf1453a",
+    "results/main/traces/onoff_1200004.csv": "722507ee8c9e4154375d596adf8c88021c426b0430181eb44672e41a146c811d",
+    "results/main/traces/burst_1200018.csv": "f00eb6f533d611b4bc2f77ea3d279b1a28f4ee6706f88f00a562fc53d5eed5fb",
+    "results/main/traces/burst_1200003.csv": "8170e3704949f7f0fecc4c1ab577cb05e24241674bc958c6202aba7217bc8938",
+    "results/main/traces/onoff_1200002.csv": "712af88869fe99426e97eca9da482277c49f05cdeeb68e7314bbd6df143894c2",
+    "results/main/traces/burst_1200008.csv": "6621e3b8bd88488240a13ff468a928975a413cb4c7d85516435b3c11e18e41e2",
+    "results/main/traces/burst_1200013.csv": "b7d602ae0a4d37c1a47227edb781aebb3b7ca4d0c2f279d8253952eca0f12f87",
+    "results/main/traces/burst_1200009.csv": "950ca54a50235a5a36c226bf201d32551048df955b425f7c85b463441f4ada77",
+    "results/main/traces/onoff_1200009.csv": "9a2d5357ac6eb85534531dffaadcc9e9405954855539d3aabfd0d2a487807148",
+    "results/main/traces/burst_1200020.csv": "fe8b852eee673e76669701be0fc347c894e661b7fab74f6c8166b2df836832e9",
+    "results/main/traces/onoff_1200020.csv": "8c0da62346db9fd19263883a8001459328b0c66263d03a82fd9b92cfc0689ef3",
+    "results/main/traces/onoff_1200012.csv": "8c4a7ae8bf838454ce0b283c5d204c81d654f1b5970502a84ccadd3127fd0c87",
+    "results/main/traces/burst_1200006.csv": "3b4f556ca36747f9270245ccd2789ae3acd37cb1327e386e115fb25a37b71c67",
+    "results/main/traces/burst_1200004.csv": "0117bfdcdea76dfd6171043fba7b95e3029901815d81e20e21ce1009c0687563",
+    "results/main/traces/onoff_1200019.csv": "4d45957852a5d3dbb7bc02088f81015d607b7bf0589619f14c33b19d9b6b98b7",
+    "results/main/traces/burst_1200014.csv": "55dd3df77d85bf3b1a579b15bbe4c8ca0aa88cccb349df36122a99533184111b",
+    "results/main/traces/onoff_1200008.csv": "7e393699d8e0650bfa788f6e0f16ed1b71a597bde99d870f141be5b6cef17471",
+    "results/main/traces/burst_1200015.csv": "640e72ff6ddcb9122773d64f78cdd3728f55a8ba8bfb593275fe1b003a1a5791",
+    "results/main/traces/burst_1200011.csv": "032e906c1878b5d623c447bed6cce2b87b89904a35c1a12cb6098708a9cfaab0",
+    "results/main/traces/onoff_1200017.csv": "c43aca51559f4d267dfd76815b0b0b488fa193eff1143b9f3467e36dafe6d6c4",
+    "results/main/traces/onoff_1200011.csv": "1838bd72107e8911b6d7477703a548b7cc99e24b1dba01b6f5bbe17803e5489b",
+    "results/main/traces/burst_1200010.csv": "2e3a4709a3f6f2ab222745fad71b599a414c77360b0445fc4f61b8a3a49cf4b9",
+    "results/main/traces/onoff_1200001.csv": "d61e523caf969711ac64ebbf97d31c64ab352af1a1053cec3ef8835860face03",
+    "results/main/traces/onoff_1200003.csv": "38f1d10719d787e5f34bf32a16e0f311eeb44b25d0e3d557653b26ee8084ef62",
+    "results/main/traces/onoff_1200018.csv": "10aea58731fbe75b6e8660ca504388e50280a27bfdae7f8f5eb64f6419521c71",
+    "results/main/traces/burst_1200007.csv": "b8ef8819bf0b6e03160384de85eb41039deb1473817e067937e7801d657784b0",
+    "results/main/traces/burst_1200002.csv": "55f2f29c26fe9a6d5be2e23f497f19624bfb7463791e12e1c1b68b69c09e202b",
+    "results/main/traces/onoff_1200015.csv": "9da7a06fa987ccc37408000b5418fb624f76cfb54caf0ed3bc5931c5bc61f500"
+  },
+  "binary_sha256": "9bb7d430ca6d022a188ec9c6fc15992614e6a78c1564e3eb885262469ccfa530"
+}

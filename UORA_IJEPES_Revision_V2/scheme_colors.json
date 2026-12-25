@@ -1,0 +1,14 @@
+{
+  "A": {
+    "color": "#0072B2",
+    "label": "Acquired report (A)"
+  },
+  "W": {
+    "color": "#D55E00",
+    "label": "Withheld information (W)"
+  },
+  "N": {
+    "color": "#009E73",
+    "label": "Omitted exchange (N)"
+  }
+}

@@ -1,0 +1,22 @@
+Passed 24 archived and 4 V2 simultaneous interval checks.
+All five measures for reused immediate V2 rows match the archived analysis.
+       metric    left     right  family     mean    lower    upper  positive  negative
+first_fresh40      rr        sa       6  -0.2461  -0.9554   0.4632         8        12
+first_fresh40      rr       ra5       6   0.2969  -0.3116   0.9053        13         7
+first_fresh40      rr discovery       6   0.3711  -0.3863   1.1285        13         7
+first_fresh40 backlog        sa       6 -19.9824 -21.7561 -18.2087         0        20
+first_fresh40 backlog       ra5       6 -19.4395 -21.0622 -17.8167         0        20
+first_fresh40 backlog discovery       6 -19.3652 -20.9158 -17.8147         0        20
+           first_fresh20  first_fresh40  first_fresh80  first_fresh100  first_age  first_rmse_mpu  first_det80  first_delay_capped  combined_pct  report_ms    tx_ms  full_fresh40
+rule                                                                                                                                                                              
+backlog           40.668         78.430         99.873           100.0     26.696           9.020        100.0              16.811        96.684    185.238  342.394        64.038
+discovery         53.832         97.795        100.000           100.0     20.070           7.675        100.0              12.914       100.000     44.933  262.794        96.212
+ra5               55.705         97.869        100.000           100.0     19.582           7.544        100.0              12.446       100.000     47.403  260.357        96.259
+rr                55.867         98.166        100.000           100.0     19.498           7.551        100.0              12.424       100.000     44.558  255.279        96.787
+sa                56.045         98.412        100.000           100.0     19.420           7.845        100.0              13.788       100.000     42.645  236.982        96.489
+Exploratory direct difference in information benefits (backlog minus credit RR), 95% pointwise (np.float64(1.4140625), np.float64(0.39702831582218834), np.float64(2.4310966841778114))
+backlog pre-event detection share 13.840277777777777 minimum on-time 94.06516679596588
+discovery pre-event detection share 13.0625 minimum on-time 100.0
+ra5 pre-event detection share 21.423611111111107 minimum on-time 100.0
+rr pre-event detection share 17.36111111111111 minimum on-time 100.0
+sa pre-event detection share 16.506944444444446 minimum on-time 100.0

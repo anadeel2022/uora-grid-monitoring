@@ -1,0 +1,6 @@
+{
+  "raw_seed_recomputation": "RR/onoff/immediate initial and combined means and simultaneous CIs match",
+  "ledger_rows": 2400,
+  "all_terminal_ledgers_close": true,
+  "cohort_partition_matches": true
+}

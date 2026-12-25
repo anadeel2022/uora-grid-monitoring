@@ -1,0 +1,6 @@
+160 matched, changed grant sequences 134 empty 0
+group    rule    timing contrast        metric  primary  n     mean     lower    upper  positive  negative
+ core backlog  deferred      A-W first_fresh40     True 20 1.267578  0.154095 2.381062        12         3
+ core backlog immediate      A-W first_fresh40     True 20 1.585938  0.289395 2.882480        13         5
+ core      rr  deferred      A-W first_fresh40     True 20 0.332031 -0.125712 0.789774         9         3
+ core      rr immediate      A-W first_fresh40     True 20 0.171875 -0.211056 0.554806        11         4

@@ -1,0 +1,9 @@
+scheduler,family,timing,initial_gain,later_loss,all_gain,joint_pattern
+backlog,burst,deferred,True,False,False,False
+backlog,burst,immediate,False,False,False,False
+backlog,onoff,deferred,False,False,False,False
+backlog,onoff,immediate,True,False,False,False
+rr,burst,deferred,False,False,False,False
+rr,burst,immediate,False,False,False,False
+rr,onoff,deferred,False,False,False,False
+rr,onoff,immediate,True,False,True,False
