@@ -1,0 +1,3 @@
+case,rule,seed,profile,station,bus,voltage,at_ms,A,W
+both,backlog,2910020,19,13,15,0.9445431445247616,1195,80,84
+both,backlog,2910022,1,31,33,0.9491448198674874,1200,30,87

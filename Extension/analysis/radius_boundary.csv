@@ -1,0 +1,2 @@
+case,rule,seed,arm,packet_id,sta,deadline_s,rx_2m_s,rx_20m_s,margin_2m_ns,margin_20m_ns
+onoff,rr,1200014,A,587,44,1.21148974196,1.211489713,1.211489833,28.95999995367049,-91.03999998316681

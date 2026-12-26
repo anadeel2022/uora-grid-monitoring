@@ -1,0 +1,37 @@
+Validated 480 branches, 240 new pairs, 229 changed grant sequences, 0 empty selected exchanges.
+  case    rule  metric contrast  n     left    right    mean      lo     hi  positive  negative
+ burst backlog initial      A-W 20  49.9074  49.9078 -0.0004 -1.1956 1.1948         9        11
+ burst      rr initial      A-W 20  63.5472  62.8852  0.6620  0.1580 1.1660        12         5
+burst2 backlog initial      A-W 20  49.9074  49.9078 -0.0004 -1.1956 1.1948         9        11
+burst2      rr initial      A-W 20  63.5472  62.8852  0.6620  0.1580 1.1660        12         5
+  core backlog initial      A-W 20 100.0000  99.8407  0.1593 -0.0735 0.3920         2         0
+  core backlog fresh40      A-W 20  78.4297  76.8438  1.5859  0.6022 2.5697        13         5
+  core      rr initial      A-W 20 100.0000 100.0000  0.0000     NaN    NaN         0         0
+  core      rr fresh40      A-W 20  98.1660  97.9941  0.1719 -0.1187 0.4624        11         4
+ joint backlog initial      A-W 20  95.8576  94.3148  1.5428  0.3049 2.7808         9         2
+ joint backlog fresh40      A-W 20  66.4004  64.0098  2.3906  0.9090 3.8723        15         5
+ joint      rr initial      A-W 20 100.0000 100.0000  0.0000     NaN    NaN         0         0
+ joint      rr fresh40      A-W 20  95.4102  95.4922 -0.0820 -0.4081 0.2441         8         7
+ mixed backlog initial      A-W 20  95.7771  94.9977  0.7794 -1.4000 2.9589         8         7
+ mixed backlog fresh40      A-W 20  65.7012  64.5254  1.1758 -0.6686 3.0202        13         7
+ mixed      rr initial      A-W 20 100.0000 100.0000  0.0000     NaN    NaN         0         0
+ mixed      rr fresh40      A-W 20  95.2090  95.3340 -0.1250 -0.5932 0.3432         8         9
+ onoff backlog initial      A-W 20  49.5780  42.7698  6.8081  5.6778 7.9385        20         0
+ onoff      rr initial      A-W 20  56.2845  51.3650  4.9195  3.6465 6.1924        18         0
+onoff2 backlog initial      A-W 20  49.5780  42.7698  6.8081  5.6778 7.9385        20         0
+onoff2      rr initial      A-W 20  56.3094  51.3650  4.9444  3.6927 6.1960        19         0
+ rings backlog initial      A-W 20  99.7107  99.9107 -0.2000 -0.6186 0.2186         0         1
+ rings backlog fresh40      A-W 20  78.1680  78.0000  0.1680 -0.9244 1.2604         7        12
+ rings      rr initial      A-W 20 100.0000 100.0000  0.0000     NaN    NaN         0         0
+ rings      rr fresh40      A-W 20  97.9160  97.5547  0.3613  0.0274 0.6953        13         4
+single backlog initial      A-W 20  99.8325  99.9306 -0.0980 -0.3032 0.1072         0         1
+single backlog fresh40      A-W 20  77.7129  76.7891  0.9238 -0.0548 1.9025        15         5
+single      rr initial      A-W 20 100.0000 100.0000  0.0000     NaN    NaN         0         0
+single      rr fresh40      A-W 20  97.8770  97.4941  0.3828  0.1021 0.6635        13         4
+      rule  radius_m  onoff  burst  contrast    low   high
+0  backlog         2  6.808 -0.000     6.809  4.971  8.646
+1       rr         2  4.944  0.662     4.282  2.910  5.655
+2  backlog        20  6.808 -0.000     6.809  4.971  8.646
+3       rr        20  4.919  0.662     4.257  2.873  5.642
+New sensitivity branches 480
+Matched all 24 packet, 4 feeder and 6 policy contrasts to earlier estimates.

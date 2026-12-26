@@ -1,0 +1,5 @@
+case,rule,n,A_all,W_all,only_A,only_W,both,neither,p_exact,affected,A_late,W_late
+base,backlog,40,40,40,0,0,40,0,,360,0,0
+base,rr,40,40,40,0,0,40,0,,360,0,0
+both,backlog,40,40,38,2,0,38,0,0.5,360,0,2
+both,rr,40,40,40,0,0,40,0,,360,0,0

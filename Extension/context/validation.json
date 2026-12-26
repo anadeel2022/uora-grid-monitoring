@@ -1,0 +1,10 @@
+{
+  "branch_runs": 480,
+  "matched_scenarios": 160,
+  "all_intervention_checks_passed": true,
+  "selected_exchange_without_reports": 0,
+  "zero_initial_seed_cohorts": 0,
+  "supported_joint_cells": 0,
+  "changed_scheduling_scenarios": 154,
+  "terminal_accounting": "all enrolled application deadlines elapsed; failures include all nondelivery causes"
+}

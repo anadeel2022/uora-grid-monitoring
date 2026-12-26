@@ -1,0 +1,20 @@
+  case    rule  n  A_all  W_all  only_A  only_W  both  neither  p_exact  affected  A_late  W_late
+ joint backlog 20     18     19       0       1    18        1      1.0       180       2       1
+ joint      rr 20     20     20       0       0    20        0      NaN       180       0       0
+ mixed backlog 20     17     17       1       1    16        2      1.0       180       4       4
+ mixed      rr 20     20     20       0       0    20        0      NaN       180       0       0
+ rings backlog 20     20     20       0       0    20        0      NaN       180       0       0
+ rings      rr 20     20     20       0       0    20        0      NaN       180       0       0
+single backlog 20     20     20       0       0    20        0      NaN       180       0       0
+single      rr 20     20     20       0       0    20        0      NaN       180       0       0
+160 matched pairs, 147 changed grant sequences, 0 empty exchanges
+case    rule  n  A_all  W_all  only_A  only_W  both  neither  p_exact  affected  A_late  W_late
+base backlog 40     40     40       0       0    40        0      NaN       360       0       0
+base      rr 40     40     40       0       0    40        0      NaN       360       0       0
+both backlog 40     40     38       2       0    38        0      0.5       360       0       2
+both      rr 40     40     40       0       0    40        0      NaN       360       0       0
+case    rule  n  metric  adjustment       A       W   mean     low   high  profiles  prof_low  prof_high
+base backlog 40 fresh40           4 78.1309 77.0029 1.1279  0.1864 2.0695        20   -0.0465     2.3024
+base      rr 40 fresh40           4 98.1367 97.7783 0.3584  0.1395 0.5773        20    0.1210     0.5958
+both backlog 40 fresh40           4 65.6074 64.6572 0.9502 -0.1015 2.0019        20   -0.1348     2.0352
+both      rr 40 fresh40           4 95.3877 94.8584 0.5293  0.0579 1.0006        20   -0.0159     1.0745

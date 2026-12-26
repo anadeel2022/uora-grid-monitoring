@@ -1,0 +1,15 @@
+{
+  "rr": ["Credit RR", "#0072B2"],
+  "backlog": ["BSR backlog", "#CC5100"],
+  "sa": ["Scheduled only", "#00886A"],
+  "ra5": ["Credit RR, 5 RA", "#975793"],
+  "discovery": ["Buffer discovery", "#956600"],
+  "binary": ["CUCB, binary", "#82344B"],
+  "cucb": ["CUCB, fair", "#6850B9"],
+  "range": ["CUCB, full range", "#536575"],
+  "cts": ["Thompson, fair", "#208CBA"],
+  "oldest": ["Age at grant", "#526F20"],
+  "age": ["Age at both stages", "#008D99"],
+  "grid": ["Voltage-weighted age", "#BA2C45"],
+  "shuffled": ["Permuted weights", "#777A88"]
+}

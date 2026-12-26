@@ -1,0 +1,9 @@
+case,rule,n,A_all,W_all,only_A,only_W,both,neither,p_exact,affected,A_late,W_late
+joint,backlog,20,18,19,0,1,18,1,1.0,180,2,1
+joint,rr,20,20,20,0,0,20,0,,180,0,0
+mixed,backlog,20,17,17,1,1,16,2,1.0,180,4,4
+mixed,rr,20,20,20,0,0,20,0,,180,0,0
+rings,backlog,20,20,20,0,0,20,0,,180,0,0
+rings,rr,20,20,20,0,0,20,0,,180,0,0
+single,backlog,20,20,20,0,0,20,0,,180,0,0
+single,rr,20,20,20,0,0,20,0,,180,0,0
